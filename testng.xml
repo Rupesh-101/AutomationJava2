@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite" thread-count="5"> 
+  <test name="DemoTest">
+    <classes>
+      <class name="serialandParllelExecutionTestNG.DemoQABase"/>
+   </classes>
+   </test>
+     
+     <test name="SpeciejetTest"> 
+		 <classes>        
+      <class name="serialandParllelExecutionTestNG.Speciejetbase"/>
+     </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
